@@ -62,3 +62,4 @@ Set up one aftertouch-to-cutoff routing in the modulation matrix on day one and 
 Arturia Cs 80 V is a trademark of Arturia. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Behaviour and available controls may differ between plugin versions.
 
 <!-- m:25d5412d87 -->
+
